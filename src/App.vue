@@ -2,15 +2,18 @@
   <RouterView />
 
   <TresCanvas clearColor="#82DBC5">
-    <TresPerspectiveCamera/>
-    <CubeRotate />
+    <TresPerspectiveCamera :position="position"/>
+    <TorusRotate />
   </TresCanvas>
 </template>
 
 <script setup lang="ts">
-import CubeRotate from './components/CubeRotate.vue'
+import TorusRotate from './components/TorusRotate.vue'
 import { RouterView } from 'vue-router'
 import { TresCanvas } from '@tresjs/core'
+import { Vector3 } from 'three'
+const position = new Vector3(0, 0, 0)
+
 
 </script>
 
