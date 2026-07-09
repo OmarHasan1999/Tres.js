@@ -3,12 +3,12 @@
 
   <TresCanvas clearColor="#82DBC5">
     <TresPerspectiveCamera :position="position"/>
-    <TorusRotate />
+    <LoadModel />
   </TresCanvas>
 </template>
 
 <script setup lang="ts">
-import TorusRotate from './components/TorusRotate.vue'
+import LoadModel from './components/LoadModel.vue'
 import { RouterView } from 'vue-router'
 import { TresCanvas } from '@tresjs/core'
 import { Vector3 } from 'three'
