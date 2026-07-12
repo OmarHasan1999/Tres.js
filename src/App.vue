@@ -1,19 +1,12 @@
 <template>
   <RouterView />
 
-  <TresCanvas clearColor="#82DBC5">
-    <TresPerspectiveCamera :position="position"/>
-    <LoadModel />
-  </TresCanvas>
+    <TheGeometries />
 </template>
 
-<script setup lang="ts">
-import LoadModel from './components/LoadModel.vue'
+<script setup>
 import { RouterView } from 'vue-router'
-import { TresCanvas } from '@tresjs/core'
-import { Vector3 } from 'three'
-const position = new Vector3(0, 0, 0)
-
+import TheGeometries from './components/TheGeometries.vue'
 
 </script>
 
