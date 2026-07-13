@@ -1,12 +1,12 @@
 <template>
   <RouterView />
 
-    <TheGeometries />
+    <TheMaterials />
 </template>
 
 <script setup>
 import { RouterView } from 'vue-router'
-import TheGeometries from './components/TheGeometries.vue'
+import TheMaterials from './components/TheMaterials.vue'
 
 </script>
 
