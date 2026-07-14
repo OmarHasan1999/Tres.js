@@ -1,12 +1,11 @@
 <template>
   <RouterView />
-
-    <Lights_Shadows />
+  <IndexComponent />
 </template>
 
 <script setup>
 import { RouterView } from 'vue-router'
-import Lights_Shadows from './components/Lights_Shadows.vue'
+import IndexComponent from './components/IndexComponent.vue'
 
 </script>
 
